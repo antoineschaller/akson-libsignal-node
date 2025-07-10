@@ -1,14 +1,27 @@
 {
-  "name": "libsignal",
+  "name": "@akson/libsignal",
   "version": "2.0.1",
-  "description": "Open Whisper Systems' libsignal for Node.js",
-  "repository": "ForstaLabs/libsignal-node",
+  "description": "Open Whisper Systems' libsignal for Node.js (Akson fork)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ForstaLabs/libsignal-node"
+  },
   "keywords": [
     "signal",
     "whispersystems",
-    "crypto"
+    "crypto",
+    "akson"
   ],
+  "author": "Akson",
   "license": "GPL-3.0",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "src/",
+    "build/",
+    "native/",
+    "protos/"
+  ],
   "dependencies": {
     "protobufjs": "6.8.8"
   },
@@ -16,5 +29,10 @@
     "eslint": "6.0.1",
     "grunt": "1.0.4",
     "grunt-cli": "1.2.0"
-  }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "readme": "README-NPM.md"
 }
