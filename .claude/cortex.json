@@ -1,0 +1,8 @@
+{
+  "external": {
+    "ci": {
+      "method": "dormant"
+    }
+  },
+  "lifecycle": "dormant"
+}
